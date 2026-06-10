@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trip Bill Settler Pro</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+</head>
+<body>
+
+<div class="card">
+    <h1>Bill Splitter</h1>
+    
+    <div class="input-group">
+        <input type="text" id="friendName" placeholder="Friend's Name">
+        <input type="number" id="amountSpent" placeholder="Amount Spent">
+        <button class="btn-add" onclick="addFriendEntry()">Add Friend</button>
+    </div>
+
+    <ul id="friendList"></ul>
+
+    <button class="btn-calc" onclick="calculateSettlement()">Calculate Final Bill</button>
+
+    <div id="output" class="result-area"></div>
+
+    <button id="downloadBtn" class="btn-download" onclick="downloadResultImage()" style="display:none;">
+        📸 Download Result Image
+    </button>
+    
+    <button class="btn-clear" onclick="clearAll()">🗑️ Clear All</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
